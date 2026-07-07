@@ -1,0 +1,32 @@
+[
+    {
+    "name": "DeepSeek-V3",
+    "host": "https://openrouter.ai/api/v1/",
+    "model": "deepseek/deepseek-chat",
+    "api_key": "apikey"
+    },
+    {
+    "name": "GPT-4o-mini",
+    "host": "https://openrouter.ai/api/v1/",
+    "model": "openai/gpt-4o-mini",
+    "api_key": "apikey"
+    },
+    {
+    "name": "Gemini-2.5-Flash-Lite",
+    "host": "https://openrouter.ai/api/v1/",
+    "model": "google/gemini-2.5-flash-lite",
+    "api_key": "apikey"
+    },
+    {
+    "name": "Llama-4-Maverick",
+    "host": "https://openrouter.ai/api/v1/",
+    "model": "meta-llama/llama-4-maverick",
+    "api_key": "apikey"
+    },
+    {
+    "name": "Qwen-3-235B",
+    "host": "https://openrouter.ai/api/v1/",
+    "model": "qwen/qwen3-235b-a22b",
+    "api_key": "apikey"
+    }
+]

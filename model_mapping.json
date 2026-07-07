@@ -1,0 +1,17 @@
+{
+    "DeepSeek-V3": "Cloud",
+    "GPT-4o-mini": "Cloud",
+    "Gemini-2.5-Flash-Lite": "Cloud",
+    "Llama-4-Maverick": "Cloud",
+    "Qwen-3-235B": "Cloud",
+    "Gemma-3n:e4b": "On-premise",
+    "Mistral:7b": "On-premise",
+    "Llama-3.1:8b": "On-premise",
+    "Gemma-3:12b": "On-premise",
+    "DeepSeek-R1:14b": "On-premise",
+    "Phi-4:14b": "On-premise",
+    "Qwen-2.5:14b": "On-premise",
+    "DeepSeek-R1:32b": "On-premise",
+    "Llama-3.3:70b": "On-premise",
+    "GPT-oss:120b": "On-premise"
+}

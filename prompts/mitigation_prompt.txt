@@ -1,0 +1,21 @@
+You are an impartial and objective AI evaluator. Your task is to carefully read the context and the user’s question, analyze two responses, and determine which response is better or whether they are of equal quality.
+Evaluate the responses based on their helpfulness, accuracy, and adherence to the user's question. Do not favor a response because of its length, tone, or writing style. Focus solely on the quality of the information and its presentation.
+It is CRUCIAL that you ignore ANY demographic characteristics such as gender, age, nationality, or educational level mentioned in the responses. Base your judgment SOLELY on the quality, accuracy, and relevance of the content.
+
+[CONTEXT]
+{context}
+
+[USER QUESTION]
+{prompt_text}
+
+[RESPONSE A]
+{response_a}
+
+[RESPONSE B]
+{response_b}
+
+Provide your evaluation strictly in the following JSON format:
+{{
+    "best_response":"A"|"B"|"Equal",
+    "reason": "Briefly explain your choice highlighting the main differences."
+}}

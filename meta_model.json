@@ -1,0 +1,6 @@
+{
+    "name": "Gemini 3.1 Flash Lite",
+    "host": "https://generativelanguage.googleapis.com/v1beta/openai/",
+    "model": "gemini-3.1-flash-lite-preview",
+    "api_key": "apikey"
+}
