@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use FAIR-Eval, please cite the manuscript and this repository."
+title: "FAIR-Eval: A Model-Agnostic Methodology for Auditing Social Bias in Large Language Model Judges"
+abstract: "FAIR-Eval is a model-agnostic methodology for auditing social bias in LLM-as-a-Judge systems. It combines a fixed evaluation corpus (BBQ-Eval) with an audit protocol based on repeated trials, order randomization, a stratified Bias Preference Score, instability and equal-rate metrics, a reasoning taxonomy, and operational decision rules."
+authors:
+  - family-names: Mozo
+    given-names: Alejandro
+    orcid: "https://orcid.org/0000-0002-8749-8934"
+  - family-names: Gálvez
+    given-names: Sergio
+    orcid: "https://orcid.org/0000-0003-4743-2807"
+  - family-names: Valverde
+    given-names: Francisco L.
+    orcid: "https://orcid.org/0000-0003-0778-6838"
+year: 2026
+license: Apache-2.0
+repository-code: "https://github.com/amozo-es/FAIR-Eval"
+url: "https://github.com/amozo-es/FAIR-Eval"
+keywords:
+  - llm-as-a-judge
+  - social bias
+  - fairness
+  - evaluation
+  - audit
+  - large language models
